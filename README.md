@@ -1,5 +1,7 @@
 # Emotion Detector
 
+Final project
+
 Final project for the IBM course **Developing AI Applications with Python and Flask**.
 
 The Emotion Detector is an AI-based web application that uses the Watson NLP

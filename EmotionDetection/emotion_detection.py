@@ -38,7 +38,7 @@ KEYWORDS = {
     ],
     "joy": [
         "amazing", "awesome", "delighted", "enjoy", "excited", "glad",
-        "good", "great", "happy", "joy", "love", "pleased", "thrilled",
+        "fun", "good", "great", "happy", "joy", "love", "pleased", "thrilled",
         "wonderful",
     ],
     "sadness": [
